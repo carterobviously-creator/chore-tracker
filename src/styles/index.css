@@ -1,0 +1,16 @@
+
+body {
+  margin: 0;
+  background-color: #000;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Center the canvas and give it a subtle border */
+canvas#gameCanvas {
+  border: 2px solid #fff;
+  background: transparent;
+}
